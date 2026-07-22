@@ -1,7 +1,6 @@
-baseURL: "https://pascalmichaillat.org/hugo-website/" 
-title: Moritz-Maria von Igelfeld
+baseURL: "https://jaahmkupete.github.io/"
+title: Mkupete Jaah
 theme: PaperMod
-
 enableInlineShortcodes: true
 enableRobotsTXT: true
 pagination:
@@ -12,25 +11,21 @@ taxonomies:
 
 menu:
     main:
-        - name: Books
-          url: books/
-          weight: 5 
-        - name: Papers
+        - name: Research
           url: papers/
+          weight: 1
+        - name: Blogs
+          url: blogs/
           weight: 2
-        - name: Courses
-          url: courses/
+        - name: Tags
+          url: tags/
           weight: 3
-        - name: Data
-          url: data/
-          weight: 4 
-        - name: Blog
-          url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-          weight: 6
-
+        - name: Archive
+          url: archive/ 
+          weight: 4
 params:
-    description: "This website hosts Moritz-Maria von Igelfeld's research papers, books, course materials, data, curriculum vitae, and contact information."
-    author: Moritz-Maria von Igelfeld
+    description: "This website hosts Mkupete Jaah's research papers, courses, and contact information."
+    author: Mkupete Jaah
     # googleAnalyticsID: "G-XXXXX"
     DateFormat: "January 2006"
     defaultTheme: light
@@ -44,7 +39,7 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: ["books","courses","papers","data"]
+    MainSections: ["papers","blogs"]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -54,50 +49,31 @@ params:
     math: true
     profileMode:
           enabled: true
-          title: Professor Dr von Igelfeld
-          subtitle: "I am a Professor in the Institute of Romance Philology at the University of Regensburg, Germany. My research focuses on Portuguese irregular verbs. I was a doctoral student of Professor Dr Dieter Vogelsang in Munich, and later a second assistant of Professor Walter Schoeffler-Henschell at the University of Wiesbaden."
+          title: Mkupete Jaah
+          subtitle: "I am a Lecturer in Economics at the University of Dar es Salaam and Mkwawa University College of Education (MUCE), and a development economist specialising in agricultural, health, and development economics in sub-Saharan Africa. My research examines the intersection of agriculture, nutrition, human capital, and poverty, with particular emphasis on climate-smart agriculture, gender disparities, and child welfare. My work has been published in journals including Health Economics, Food Policy, Global Food Security, and Agricultural Economics. I hold a PhD in Economics from Stellenbosch University."
           imageUrl: "picture.jpeg"
           imageWidth: 160
           imageHeight: 160
           buttons:
-            - name: Papers
+            - name: Research
               url: papers/
-            - name: Data
-              url: data/
-            - name: Books
-              url: books/
-            - name: Courses
-              url: courses/
-            - name: Tags
-              url: tags/
-            - name: Archive
-              url: archive/
-            - name: Blog
-              url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-
+            - name: Resume
+              url: cv.pdf
+            - name: Blogs
+              url: blogs/
     socialIcons:
         - name: CV
           url: cv.pdf
         - name: Email
-          url: mailto:user@gmail.com
-        - name: Zoom
-          url: https://www.zoom.us/my/user
-        - name: Location
-          url: location/
+          url: "mailto:jaah.mkupete@udsm.ac.tz?cc=jaah.mkupete@muce.ac.tz"
+        - name: Google Scholar
+          url: https://scholar.google.com/citations?user=upSyIrgAAAAJ&hl=en
+        - name: LinkedIn
+          url: https://www.linkedin.com/in/mkupete-jaah-694bb267/
         - name: Office Hours
           url: officehours/
-        - name: Google Scholar
-          url: https://scholar.google.com/citations?user=user
-        - name: GitHub
-          url: https://github.com/user
-        - name: YouTube
-          url: https://www.youtube.com/@user
-        - name: Substack
-          url: https://user.substack.com
-        - name: Twitter
-          url: https://x.com/user
-        - name: Bluesky
-          url: https://bsky.app/profile/user.bsky.social
+        - name: Location
+          url: location/
 
     assets:
         disableScrollBarStyle: true
@@ -105,7 +81,7 @@ params:
         hiddenInList: false
         hiddenInSingle: true
     label:
-      text: "Moritz-Maria von Igelfeld"
+      text: "Mkupete Jaah"
       icon: favicon.ico
       iconHeight: 18
 

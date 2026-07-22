@@ -1,0 +1,6 @@
+---
+title: "Welcome"
+date: 2026-07-22
+---
+
+This is my first post. More to come soon.
