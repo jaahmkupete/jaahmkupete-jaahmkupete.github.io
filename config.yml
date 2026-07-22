@@ -49,8 +49,8 @@ params:
     math: true
     profileMode:
           enabled: true
-          title: Mkupete Jaah
-          subtitle: "I am a Lecturer in Economics at the University of Dar es Salaam and Mkwawa University College of Education (MUCE), and a development economist specialising in agricultural, health, and development economics in sub-Saharan Africa. My research examines the intersection of agriculture, nutrition, human capital, and poverty, with particular emphasis on climate-smart agriculture, gender disparities, and child welfare. My work has been published in journals including Health Economics, Food Policy, Global Food Security, and Agricultural Economics. I hold a PhD in Economics from Stellenbosch University."
+          title: Mkupete Jaah (PhD)
+          subtitle: "I am a Lecturer in Economics at the University of Dar es Salaam and Mkwawa University College of Education (MUCE), and a development economist specialising in agricultural, health, and development economics in sub-Saharan Africa. My research examines the intersection of agriculture, nutrition, human capital, and poverty, with particular emphasis on climate-smart agriculture, gender disparities, and child welfare."
           imageUrl: "picture.jpeg"
           imageWidth: 160
           imageHeight: 160
